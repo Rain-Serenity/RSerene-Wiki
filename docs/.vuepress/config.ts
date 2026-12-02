@@ -172,10 +172,6 @@ export default defineUserConfig({
             text: '空島生存',
             children: ['/zh-tw/island/introduction.md', '/zh-tw/island/settings.md', '/zh-tw/island/command.md', '/zh-tw/island/faq.md'],
           }],
-          '/zh-tw/cirnoark/': [{
-            text: '完美算術工坊',
-            children: ['/zh-tw/cirnoark/introduction.md', '/zh-tw/cirnoark/settings.md', '/zh-tw/cirnoark/command.md', '/zh-tw/cirnoark/faq.md'],
-          }],
           '/zh-tw/about/': [{
             text: '關於我們',
             children: ['/zh-tw/about/history.md', '/zh-tw/about/contributions.md', '/zh-tw/about/rules.md', '/zh-tw/about/sponsor.md'],
@@ -186,7 +182,6 @@ export default defineUserConfig({
           { text: "最新活動", children: [ {text: '雨潤九州·金秋床戰(已結束)', link: '/zh-tw/event/golden-autumn-bedwars-2026.html'}, {text: '方塊協奏曲(已結束)', link: '/zh-tw/event/concerto-of-blocks-2026.html'}]},
           { text: '純淨生存', children: [ {text: '簡單介紹', link: '/zh-tw/survival/introduction.html'}, {text: '基本設定', link: '/zh-tw/survival/settings.html'}, {text: '指令列表', link: '/zh-tw/survival/command.html'}, {text: '常見問題', link: '/zh-tw/survival/faq.html'} ] },
           { text: '空島生存', children: [ {text: '簡單介紹', link: '/zh-tw/island/introduction.html'}, {text: '基本設定', link: '/zh-tw/island/settings.html'}, {text: '指令列表', link: '/zh-tw/island/command.html'}, {text: '常見問題', link: '/zh-tw/island/faq.html'} ] },
-          { text: '完美算術工坊', children: [ {text: '簡單介紹', link: '/zh-tw/cirnoark/introduction.html'}, {text: '基本設定', link: '/zh-tw/cirnoark/settings.html'}, {text: '指令列表', link: '/zh-tw/cirnoark/command.html'}, {text: '常見問題', link: '/zh-tw/cirnoark/faq.html'} ] },
           { text: '關於我們', children: [ {text: '伺服器歷史', link: '/zh-tw/about/history.html'}, {text: '伺服器貢獻者', link: '/zh-tw/about/contributions.html'}, {text: '伺服器管理條例', link: '/zh-tw/about/rules.html'}, {text: '贊助伺服器', link: '/zh-tw/about/sponsor.html'} ] },
           { text: '相關連結', children: [ {text: 'GitHub', link: 'https://GitHub.com/Rain-Serenity/'}, {text: 'MCBBS紀念版', link: 'https://www.MCBBS.co/thread-5031-1-1.html'}, {text: 'MineBBS', link: 'https://www.MineBBS.com/threads/1-21-1.28390/'}, {text: 'Minecraft Wiki', link: 'https://Minecraft.Wiki/'}, {text: 'NameMC', link: 'https://NameMC.com/server/play.rserene.com'}, {text: '伺服器封禁列表', link: 'https://Bans.RSerene.com/'}, {text: '苦力怕論壇', link: 'https://KLPBBS.com/thread-171662-1-1.html'} ]}
         ],
@@ -265,10 +260,6 @@ export default defineUserConfig({
             text: 'Skyblock Mode',
             children: ['/en-us/island/introduction.md', '/en-us/island/settings.md', '/en-us/island/command.md', '/en-us/island/faq.md'],
           }],
-          '/en-us/cirnoark/': [{
-            text: 'CirnoArk',
-            children: ['/en-us/cirnoark/introduction.md', '/en-us/cirnoark/settings.md', '/en-us/cirnoark/command.md', '/en-us/cirnoark/faq.md'],
-          }],
           '/en-us/about/': [{
             text: 'About Server',
             children: ['/en-us/about/history.md', '/en-us/about/contributions.md', '/en-us/about/rules.md', '/en-us/about/sponsor.md'],
@@ -279,7 +270,6 @@ export default defineUserConfig({
           { text: "Events", children: [ {text: 'RSerene Nine Provinces · Golden Autumn Bedwars (Ended)', link: '/en-us/event/golden-autumn-bedwars-2026.html'}, {text: 'Concerto of Blocks (Ended)', link: '/en-us/event/concerto-of-blocks-2026.html'}]},
           { text: 'Survival Mode', children: [ {text: 'Introduction', link: '/en-us/survival/introduction.html'}, {text: 'Settings', link: '/en-us/survival/settings.html'}, {text: 'Command List', link: '/en-us/survival/command.html'}, {text: 'FAQ', link: '/en-us/survival/faq.html'} ] },
           { text: 'Skyblock Mode', children: [ {text: 'Introduction', link: '/en-us/island/introduction.html'}, {text: 'Settings', link: '/en-us/island/settings.html'}, {text: 'Command List', link: '/en-us/island/command.html'}, {text: 'FAQ', link: '/en-us/island/faq.html'} ] },
-          { text: 'CirnoArk', children: [ {text: 'Introduction', link: '/en-us/cirnoark/introduction.html'}, {text: 'Settings', link: '/en-us/cirnoark/settings.html'}, {text: 'Command List', link: '/en-us/cirnoark/command.html'}, {text: 'FAQ', link: '/en-us/cirnoark/faq.html'} ] },
           { text: 'About Us', children: [ {text: 'Server History', link: '/en-us/about/history.html'}, {text: 'Contributors', link: '/en-us/about/contributions.html'}, {text: 'Server Rules', link: '/en-us/about/rules.html'}, {text: 'Sponsor', link: '/en-us/about/sponsor.html'} ] },
           { text: 'Related Links', children: [ {text: 'GitHub', link: 'https://GitHub.com/Rain-Serenity/'}, {text: 'MCBBS Memorial', link: 'https://www.MCBBS.co/thread-5031-1-1.html'}, {text: 'MineBBS', link: 'https://www.MineBBS.com/threads/1-21-1.28390/'}, {text: 'Minecraft Wiki', link: 'https://Minecraft.Wiki/'}, {text: 'NameMC', link: 'https://NameMC.com/server/play.rserene.com'}, {text: 'Ban List', link: 'https://Bans.RSerene.com/'}, {text: 'KLPBBS', link: 'https://KLPBBS.com/thread-171662-1-1.html'} ]}
         ],
@@ -358,10 +348,6 @@ export default defineUserConfig({
             text: 'Островной режим',
             children: ['/ru-ru/island/introduction.md', '/ru-ru/island/settings.md', '/ru-ru/island/command.md', '/ru-ru/island/faq.md'],
           }],
-          '/ru-ru/cirnoark/': [{
-            text: 'CirnoArk',
-            children: ['/ru-ru/cirnoark/introduction.md', '/ru-ru/cirnoark/settings.md', '/ru-ru/cirnoark/command.md', '/ru-ru/cirnoark/faq.md'],
-          }],
           '/ru-ru/about/': [{
             text: 'О сервере',
             children: ['/ru-ru/about/history.md', '/ru-ru/about/contributions.md', '/ru-ru/about/rules.md', '/ru-ru/about/sponsor.md'],
@@ -372,7 +358,6 @@ export default defineUserConfig({
           { text: "События", children: [ {text: 'RSerene Девять провинций · BedWars «Золотая осень» (завершён)', link: '/ru-ru/event/golden-autumn-bedwars-2026.html'}, {text: 'Концерт блоков (завершён)', link: '/ru-ru/event/concerto-of-blocks-2026.html'}]},
           { text: 'Выживание', children: [ {text: 'Введение', link: '/ru-ru/survival/introduction.html'}, {text: 'Настройки', link: '/ru-ru/survival/settings.html'}, {text: 'Команды', link: '/ru-ru/survival/command.html'}, {text: 'FAQ', link: '/ru-ru/survival/faq.html'} ] },
           { text: 'Островной режим', children: [ {text: 'Введение', link: '/ru-ru/island/introduction.html'}, {text: 'Настройки', link: '/ru-ru/island/settings.html'}, {text: 'Команды', link: '/ru-ru/island/command.html'}, {text: 'FAQ', link: '/ru-ru/island/faq.html'} ] },
-          { text: 'CirnoArk', children: [ {text: 'Введение', link: '/ru-ru/cirnoark/introduction.html'}, {text: 'Настройки', link: '/ru-ru/cirnoark/settings.html'}, {text: 'Команды', link: '/ru-ru/cirnoark/command.html'}, {text: 'FAQ', link: '/ru-ru/cirnoark/faq.html'} ] },
           { text: 'О нас', children: [ {text: 'История', link: '/ru-ru/about/history.html'}, {text: 'Авторы', link: '/ru-ru/about/contributions.html'}, {text: 'Правила', link: '/ru-ru/about/rules.html'}, {text: 'Спонсорство', link: '/ru-ru/about/sponsor.html'} ] },
           { text: 'Ссылки', children: [ {text: 'GitHub', link: 'https://GitHub.com/Rain-Serenity/'}, {text: 'MCBBS Memorial', link: 'https://www.MCBBS.co/thread-5031-1-1.html'}, {text: 'MineBBS', link: 'https://www.MineBBS.com/threads/1-21-1.28390/'}, {text: 'Minecraft Wiki', link: 'https://Minecraft.Wiki/'}, {text: 'NameMC', link: 'https://NameMC.com/server/play.rserene.com'}, {text: 'Список банов', link: 'https://Bans.RSerene.com/'}, {text: 'KLPBBS', link: 'https://KLPBBS.com/thread-171662-1-1.html'} ]}
         ],
@@ -451,10 +436,6 @@ export default defineUserConfig({
             text: 'スカイブロックモード',
             children: ['/ja-jp/island/introduction.md', '/ja-jp/island/settings.md', '/ja-jp/island/command.md', '/ja-jp/island/faq.md'],
           }],
-          '/ja-jp/cirnoark/': [{
-            text: 'CirnoArk',
-            children: ['/ja-jp/cirnoark/introduction.md', '/ja-jp/cirnoark/settings.md', '/ja-jp/cirnoark/command.md', '/ja-jp/cirnoark/faq.md'],
-          }],
           '/ja-jp/about/': [{
             text: 'サーバーについて',
             children: ['/ja-jp/about/history.md', '/ja-jp/about/contributions.md', '/ja-jp/about/rules.md', '/ja-jp/about/sponsor.md'],
@@ -465,7 +446,6 @@ export default defineUserConfig({
           { text: "イベント", children: [ {text: '雨潤九州・金秋ベッドウォーズ（終了）', link: '/ja-jp/event/golden-autumn-bedwars-2026.html'}, {text: 'ブロック協奏曲（終了）', link: '/ja-jp/event/concerto-of-blocks-2026.html'}]},
           { text: 'サバイバル', children: [ {text: '紹介', link: '/ja-jp/survival/introduction.html'}, {text: '設定', link: '/ja-jp/survival/settings.html'}, {text: 'コマンド一覧', link: '/ja-jp/survival/command.html'}, {text: 'FAQ', link: '/ja-jp/survival/faq.html'} ] },
           { text: 'スカイブロック', children: [ {text: '紹介', link: '/ja-jp/island/introduction.html'}, {text: '設定', link: '/ja-jp/island/settings.html'}, {text: 'コマンド一覧', link: '/ja-jp/island/command.html'}, {text: 'FAQ', link: '/ja-jp/island/faq.html'} ] },
-          { text: 'CirnoArk', children: [ {text: '紹介', link: '/ja-jp/cirnoark/introduction.html'}, {text: '設定', link: '/ja-jp/cirnoark/settings.html'}, {text: 'コマンド一覧', link: '/ja-jp/cirnoark/command.html'}, {text: 'FAQ', link: '/ja-jp/cirnoark/faq.html'} ] },
           { text: 'サーバーについて', children: [ {text: '歴史', link: '/ja-jp/about/history.html'}, {text: '貢献者', link: '/ja-jp/about/contributions.html'}, {text: 'ルール', link: '/ja-jp/about/rules.html'}, {text: 'スポンサー', link: '/ja-jp/about/sponsor.html'} ] },
           { text: '関連リンク', children: [ {text: 'GitHub', link: 'https://GitHub.com/Rain-Serenity/'}, {text: 'MCBBS Memorial', link: 'https://www.MCBBS.co/thread-5031-1-1.html'}, {text: 'MineBBS', link: 'https://www.MineBBS.com/threads/1-21-1.28390/'}, {text: 'Minecraft Wiki', link: 'https://Minecraft.Wiki/'}, {text: 'NameMC', link: 'https://NameMC.com/server/play.rserene.com'}, {text: 'BANリスト', link: 'https://Bans.RSerene.com/'}, {text: 'KLPBBS', link: 'https://KLPBBS.com/thread-171662-1-1.html'} ]}
         ],
@@ -544,10 +524,6 @@ export default defineUserConfig({
             text: '스카이블록 모드',
             children: ['/ko-kr/island/introduction.md', '/ko-kr/island/settings.md', '/ko-kr/island/command.md', '/ko-kr/island/faq.md'],
           }],
-          '/ko-kr/cirnoark/': [{
-            text: 'CirnoArk',
-            children: ['/ko-kr/cirnoark/introduction.md', '/ko-kr/cirnoark/settings.md', '/ko-kr/cirnoark/command.md', '/ko-kr/cirnoark/faq.md'],
-          }],
           '/ko-kr/about/': [{
             text: '서버 소개',
             children: ['/ko-kr/about/history.md', '/ko-kr/about/contributions.md', '/ko-kr/about/rules.md', '/ko-kr/about/sponsor.md'],
@@ -558,7 +534,6 @@ export default defineUserConfig({
           { text: "이벤트", children: [ {text: 'RSerene 구주·황금빛 가을 베드워즈(종료)', link: '/ko-kr/event/golden-autumn-bedwars-2026.html'}, {text: '블록 협주곡(종료)', link: '/ko-kr/event/concerto-of-blocks-2026.html'}]},
           { text: '서바이벌', children: [ {text: '소개', link: '/ko-kr/survival/introduction.html'}, {text: '설정', link: '/ko-kr/survival/settings.html'}, {text: '명령어 목록', link: '/ko-kr/survival/command.html'}, {text: 'FAQ', link: '/ko-kr/survival/faq.html'} ] },
           { text: '스카이블록', children: [ {text: '소개', link: '/ko-kr/island/introduction.html'}, {text: '설정', link: '/ko-kr/island/settings.html'}, {text: '명령어 목록', link: '/ko-kr/island/command.html'}, {text: 'FAQ', link: '/ko-kr/island/faq.html'} ] },
-          { text: 'CirnoArk', children: [ {text: '소개', link: '/ko-kr/cirnoark/introduction.html'}, {text: '설정', link: '/ko-kr/cirnoark/settings.html'}, {text: '명령어 목록', link: '/ko-kr/cirnoark/command.html'}, {text: 'FAQ', link: '/ko-kr/cirnoark/faq.html'} ] },
           { text: '서버 정보', children: [ {text: '역사', link: '/ko-kr/about/history.html'}, {text: '기여자', link: '/ko-kr/about/contributions.html'}, {text: '규칙', link: '/ko-kr/about/rules.html'}, {text: '후원', link: '/ko-kr/about/sponsor.html'} ] },
           { text: '관련 링크', children: [ {text: 'GitHub', link: 'https://GitHub.com/Rain-Serenity/'}, {text: 'MCBBS Memorial', link: 'https://www.MCBBS.co/thread-5031-1-1.html'}, {text: 'MineBBS', link: 'https://www.MineBBS.com/threads/1-21-1.28390/'}, {text: 'Minecraft Wiki', link: 'https://Minecraft.Wiki/'}, {text: 'NameMC', link: 'https://NameMC.com/server/play.rserene.com'}, {text: '밴 목록', link: 'https://Bans.RSerene.com/'}, {text: 'KLPBBS', link: 'https://KLPBBS.com/thread-171662-1-1.html'} ]}
         ],
@@ -637,10 +612,6 @@ export default defineUserConfig({
             text: 'Skyblock-Modus',
             children: ['/de-de/island/introduction.md', '/de-de/island/settings.md', '/de-de/island/command.md', '/de-de/island/faq.md'],
           }],
-          '/de-de/cirnoark/': [{
-            text: 'CirnoArk',
-            children: ['/de-de/cirnoark/introduction.md', '/de-de/cirnoark/settings.md', '/de-de/cirnoark/command.md', '/de-de/cirnoark/faq.md'],
-          }],
           '/de-de/about/': [{
             text: 'Über den Server',
             children: ['/de-de/about/history.md', '/de-de/about/contributions.md', '/de-de/about/rules.md', '/de-de/about/sponsor.md'],
@@ -651,7 +622,6 @@ export default defineUserConfig({
           { text: "Veranstaltungen", children: [ {text: 'Rain Serenity Neun Provinzen · Goldener Herbst BedWars (beendet)', link: '/de-de/event/golden-autumn-bedwars-2026.html'}, {text: 'Block-Konzert (beendet)', link: '/de-de/event/concerto-of-blocks-2026.html'}]},
           { text: 'Survival', children: [ {text: 'Einführung', link: '/de-de/survival/introduction.html'}, {text: 'Einstellungen', link: '/de-de/survival/settings.html'}, {text: 'Befehlsliste', link: '/de-de/survival/command.html'}, {text: 'FAQ', link: '/de-de/survival/faq.html'} ] },
           { text: 'Skyblock', children: [ {text: 'Einführung', link: '/de-de/island/introduction.html'}, {text: 'Einstellungen', link: '/de-de/island/settings.html'}, {text: 'Befehlsliste', link: '/de-de/island/command.html'}, {text: 'FAQ', link: '/de-de/island/faq.html'} ] },
-          { text: 'CirnoArk', children: [ {text: 'Einführung', link: '/de-de/cirnoark/introduction.html'}, {text: 'Einstellungen', link: '/de-de/cirnoark/settings.html'}, {text: 'Befehlsliste', link: '/de-de/cirnoark/command.html'}, {text: 'FAQ', link: '/de-de/cirnoark/faq.html'} ] },
           { text: 'Über uns', children: [ {text: 'Servergeschichte', link: '/de-de/about/history.html'}, {text: 'Mitwirkende', link: '/de-de/about/contributions.html'}, {text: 'Serverregeln', link: '/de-de/about/rules.html'}, {text: 'Spenden', link: '/de-de/about/sponsor.html'} ] },
           { text: 'Relevante Links', children: [ {text: 'GitHub', link: 'https://GitHub.com/Rain-Serenity/'}, {text: 'MCBBS Memorial', link: 'https://www.MCBBS.co/thread-5031-1-1.html'}, {text: 'MineBBS', link: 'https://www.MineBBS.com/threads/1-21-1.28390/'}, {text: 'Minecraft Wiki', link: 'https://Minecraft.Wiki/'}, {text: 'NameMC', link: 'https://NameMC.com/server/play.rserene.com'}, {text: 'Bannliste', link: 'https://Bans.RSerene.com/'}, {text: 'KLPBBS', link: 'https://KLPBBS.com/thread-171662-1-1.html'} ]}
         ],
