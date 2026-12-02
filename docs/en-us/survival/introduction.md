@@ -1,12 +1,19 @@
 ---
 author: Chosen_1st , maomaozhanshi
 ---
+
 # Basic Introduction
 
 ## Rain Serenity Survival Server
-**Welcome to the Rain Serenity Survival Server, a completely non-profit vanilla survival server dedicated to restoring the purest essence of Minecraft. We insist on not adding any plugins or mods that affect survival balance, with no paid items — all content is freely accessible.**
-::: tip Reminder
-Although the server does not have premium authentication enabled, non-premium users need <a href="https://littleskin.cn" target="_blank">LittleSkin</a> login to join the server. Therefore, non-premium users, please register an account at <a href="https://littleskin.cn" target="_blank">LittleSkin</a> and log in with your <a href="https://littleskin.cn" target="_blank">LittleSkin</a> account in a third-party launcher before joining the server!
+
+Welcome to the Rain Serenity Survival Server!
+
+This is a non-profit Minecraft server focused on vanilla survival. We want to preserve the original gameplay as much as possible, so we do not add plugins or mods that affect survival balance, and there are no paid features. Whether you are just starting out or already have your own builds and plans, you are welcome to join us.
+
+::: tip Note
+The server does not have premium authentication enabled, but non-premium players must log in through <a href="https://littleskin.cn" target="_blank">LittleSkin</a> to join.
+
+Please register an account at <a href="https://littleskin.cn" target="_blank">LittleSkin</a> first, then log in with your LittleSkin account in a third-party launcher before joining the server.
 :::
 
 | Type                   | Status                                                                 |
@@ -32,10 +39,18 @@ Although the server does not have premium authentication enabled, non-premium us
 
 ## Core Features
 
-* **Pure Vanilla Experience, Back to the Essence: Fully based on Minecraft 26.3 official vanilla mechanics, with no gameplay alterations. Start with your first wooden pickaxe and build magnificent automated farms and structures with your own hands, experiencing the most authentic survival experience.** <br>
+- **Vanilla survival with no extra gameplay changes**
 
-* **Non-profit Forever, Save Data Never Deleted: The server is operated out of passion by the owner on a non-profit basis. We are committed to permanent save data retention and regular backups, ensuring that your painstaking builds and memories are well protected.** <br>
+  The server uses vanilla Minecraft 26.3 mechanics, with no plugins or mods that affect survival balance. From gathering wood and crafting tools to building houses, redstone contraptions, and automated farms, you play the game the way it is meant to be played. We hope you can enjoy the familiar fun of vanilla survival here.
 
-* **Friendly Co-building, Harmonious Community: We promote a community atmosphere of mutual help and polite communication. Whether you're a master builder, redstone enthusiast, or a casual player, you can find your own comfortable space here.** <br>
+- **Non-profit operation with long-term world retention**
 
-* **Fair and Just, Clean Environment: Cheating and griefing are strictly prohibited. Through clear rules and transparent management, we are committed to maintaining a pure survival environment where every player's efforts are respected.** <br>
+  The server is maintained by the owner personally as a hobby, with no paid features. The world is kept long-term and backed up regularly. The houses, farms, and projects you spend time building deserve to be preserved.
+
+- **Easy communication and building together**
+
+  We welcome all kinds of players. Whether you enjoy building, experimenting with redstone, or just want a quiet place to survive at your own pace, you can play the way you like. You can also chat in the group when you run into problems and share your creations and ideas with other players.
+
+- **No cheating, a healthy survival environment**
+
+  Cheating, griefing, and other behavior that affects other players' experience are prohibited. We hope every player earns resources and completes builds through their own effort, and that everyone respects each other's work and helps keep this survival world in good shape.

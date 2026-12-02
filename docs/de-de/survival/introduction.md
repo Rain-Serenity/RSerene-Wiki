@@ -1,25 +1,32 @@
 ---
 author: Chosen_1st , maomaozhanshi
 ---
+
 # Grundlegende Einführung
 
 ## Rain Serenity Survival-Server
-**Willkommen auf dem Rain Serenity Survival-Server, einem rein gemeinnützigen Vanilla-Survival-Server, der sich dem ursprünglichsten Spielspaß von Minecraft verschrieben hat. Wir fügen keinerlei Plugins oder Mods hinzu, die das Survival-Gleichgewicht beeinflussen, es gibt keine kostenpflichtigen Inhalte – alle Inhalte sind vollständig kostenlos zugänglich.**
-::: tip Hinweis
-Obwohl auf dem Server keine Premium-Authentifizierung aktiviert ist, benötigen Nicht-Premium-Nutzer einen <a href="https://littleskin.cn" target="_blank">LittleSkin</a>-Login, um dem Server beizutreten. Daher registrieren sich Nicht-Premium-Nutzer bitte zuerst bei <a href="https://littleskin.cn" target="_blank">LittleSkin</a> und melden sich in einem Drittanbieter-Launcher mit ihrem <a href="https://littleskin.cn" target="_blank">LittleSkin</a>-Konto an, bevor sie dem Server beitreten!
+
+Willkommen auf dem Rain Serenity Survival-Server!
+
+Dies ist ein gemeinnütziger Minecraft-Server mit Schwerpunkt auf Vanilla-Survival. Wir möchten das ursprüngliche Gameplay so weit wie möglich bewahren und fügen daher keine Plugins oder Mods hinzu, die das Survival-Gleichgewicht beeinflussen. Es gibt auch keine kostenpflichtigen Inhalte. Egal, ob du gerade erst mit dem Survival beginnst oder schon eigene Gebäude und Pläne hast – komm gerne dazu und spiele mit uns.
+
+::: tip Achtung
+Auf dem Server ist die Premium-Authentifizierung nicht aktiviert, aber Nicht-Premium-Spieler müssen sich über <a href="https://littleskin.cn" target="_blank">LittleSkin</a> anmelden, um den Server zu betreten.
+
+Registriere dich bitte zuerst bei <a href="https://littleskin.cn" target="_blank">LittleSkin</a> und melde dich dann in einem Drittanbieter-Launcher mit deinem LittleSkin-Konto an. Danach kannst du dem Server beitreten.
 :::
 
-| Typ                    | Status                                                                     |
-|------------------------|----------------------------------------------------------------------------|
-| Unterstützte Version   | 26.3                                                                       |
-| Geschäftsmodell        | Gemeinnütziger Server » Alles kostenlos + akzeptiert „bedingungslose“ Spenden |
-| Spielmodus             | Survival                                                                   |
-| Netzwerktyp            | Multi-Line                                                                 |
-| Premium-Authentifizierung | Keine                                                                   |
-| Maximale Spielerzahl   | 40                                                                         |
-| Whitelist              | Keine                                                                      |
-| Kontakt                | QQ-Gruppe: 902620497                                                       |
-| Server-IP/Domain       | Play.RSerene.com                                                           |
+| Typ                       | Status                                                                        |
+|---------------------------|-------------------------------------------------------------------------------|
+| Unterstützte Version      | 26.3                                                                          |
+| Geschäftsmodell           | Gemeinnütziger Server » Alles kostenlos + akzeptiert „bedingungslose“ Spenden |
+| Spielmodus                | Survival                                                                      |
+| Netzwerktyp               | Multi-Line                                                                    |
+| Premium-Authentifizierung | Keine                                                                         |
+| Maximale Spielerzahl      | 40                                                                            |
+| Whitelist                 | Keine                                                                         |
+| Kontakt                   | QQ-Gruppe: 902620497                                                          |
+| Server-IP/Domain          | Play.RSerene.com                                                              |
 
 <ClientOnly>
   <iframe 
@@ -32,10 +39,18 @@ Obwohl auf dem Server keine Premium-Authentifizierung aktiviert ist, benötigen 
 
 ## Kernmerkmale
 
-* **Reines Vanilla-Erlebnis, zurück zum Wesentlichen: Vollständig auf den offiziellen Vanilla-Mechaniken von Minecraft 26.3 basierend, ohne jegliche Veränderung des Gameplays. Du beginnst mit deiner ersten Holzspitzhacke und erschaffst mit eigenen Händen gewaltige automatisierte Farmen und beeindruckende Bauwerke – für den ursprünglichsten Survival-Spaß.** <br>
+- **Reines Vanilla-Survival, ohne das Gameplay zu verändern**
 
-* **Gemeinnützig und dauerhaft, Spielstand wird nicht gelöscht: Der Server wird aus Leidenschaft vom Serverbesitzer gemeinnützig betrieben. Wir verpflichten uns zur dauerhaften Aufbewahrung und regelmäßigen Sicherung des Spielstands, damit deine mit viel Mühe errichteten Bauwerke und Erinnerungen sorgfältig bewahrt werden und keine Arbeit verloren geht.** <br>
+  Der Server nutzt die Vanilla-Mechaniken von Minecraft 26.3 und fügt keine Plugins oder Mods hinzu, die das Survival-Gleichgewicht beeinflussen. Vom Sammeln von Holz und Herstellen von Werkzeugen über den Bau von Häusern und Redstone-Vorrichtungen bis hin zu automatisierten Farmen – das Spiel funktioniert einfach so, wie es funktionieren sollte. Wir hoffen, dass du hier die vertraute Freude am ursprünglichen Survival erleben kannst.
 
-* **Freundliches Miteinander, harmonische Community: Wir fördern eine Gemeinschaft, in der man sich gegenseitig hilft und höflich miteinander umgeht. Hier finden sowohl Baumeister, Redstone-Enthusiasten als auch entspannte Gelegenheitsspieler ihren eigenen Wohlfühlbereich und genießen Survival im ruhigen Tempo.** <br>
+- **Gemeinnützig betrieben, Spielstand langfristig erhalten**
 
-* **Fair und gerecht, saubere Umgebung: Jegliches Cheaten und Zerstören ist streng verboten. Durch klare Regeln und transparente Verwaltung halten wir eine reine Survival-Umgebung aufrecht, in der die Mühe jedes Spielers respektiert wird.** <br>
+  Der Server wird vom Serverbesitzer aus Leidenschaft gemeinnützig betrieben und bietet keine kostenpflichtigen Inhalte. Der Spielstand wird langfristig aufbewahrt und regelmäßig gesichert. Die Häuser, Farmen und Projekte, in die du Zeit investiert hast, verdienen es, gut bewahrt zu werden.
+
+- **Entspannte Kommunikation, gemeinsames Bauen**
+
+  Wir heißen unterschiedliche Spielertypen willkommen. Ob du gerne baust, Redstone erforscht oder einfach in Ruhe surviven möchtest – du kannst in deinem eigenen Tempo spielen. Bei Fragen kannst du dich auch in der Gruppe austauschen und deine Werke und Ideen mit anderen Spielern teilen.
+
+- **Cheaten abgelehnt, eine normale Survival-Umgebung erhalten**
+
+  Auf dem Server sind Cheaten, böswilliges Zerstören und andere Verhaltensweisen, die das Spielerlebnis anderer beeinträchtigen, verboten. Wir möchten, dass jeder Spieler Ressourcen durch eigene Anstrengungen erhält und Bauten selbst errichtet, und dass wir gegenseitig die Arbeit des anderen respektieren und diese Survival-Welt gemeinsam in gutem Zustand halten.

@@ -19,8 +19,8 @@
 | /playtime                               | 查看你的在線時長                    |                                                           |
 | /playtimetop                            | 查看伺服器在線時長排行榜                |                                                           |
 | /removehome <你的家名稱>                     | 刪除家                         |                                                           |
-| /res create <領地名>                       | 建立領地                        | 需要先使用木鋤頭選兩個點                                              |
-| /res give <領地名> <玩家名>                   | 將某個領地給予一名玩家                 | 需要使用/res confirm確認                                        |
+| /res create <領地名>                       | 建立領地                        | 需要先用木鋤頭選兩個點                                               |
+| /res give <領地名> <玩家名>                   | 給予某個領地給一名玩家                 | 需要使用/res confirm確認                                        |
 | /res help                               | 獲取領地插件的幫助                   |                                                           |
 | /res pset <玩家名> <權限名> true/false/remove | 設定領地個人權限                    | 在要調整的領地內執行無需指定領地名稱，若只使用/res set <玩家名>可以打開這個玩家在此領地權限設定的GUI |
 | /res remove <領地名>                       | 刪除某個領地                      | 需要使用/res confirm確認                                        |
