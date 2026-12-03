@@ -33,7 +33,7 @@ author: Chosen_1st , maomaozhanshi
 Просто следуйте шагам на изображениях ниже:
 
 <div style="display:grid; grid-template-columns: 1fr; gap:16px; max-width:720px; margin:20px auto;">
-<img src="/images/1.png" style="width:100%;" />
+Сначала откройте сайт [LittleSkin](https://littleskin.cn)
 <img src="/images/2.png" style="width:100%;" />
 <img src="/images/3.png" style="width:100%;" />
 <img src="/images/4.png" style="width:100%;" />

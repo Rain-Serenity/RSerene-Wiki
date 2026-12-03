@@ -79,8 +79,6 @@ Use `/gmp market gui` to open the global market and trade items with other playe
 
 - Use `/sell gui` to open the buyback menu.
 - Place sellable items in the menu; they are sold automatically when you close it.
-- Repairing items is free.
-- When scrapping a machine, part of its materials is refunded.
 
 **Items the system shop buys:**
 

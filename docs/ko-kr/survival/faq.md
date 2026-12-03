@@ -33,7 +33,7 @@ author: Chosen_1st , maomaozhanshi
 아래 이미지 순서대로 따라 하시면 됩니다:
 
 <div style="display:grid; grid-template-columns: 1fr; gap:16px; max-width:720px; margin:20px auto;">
-<img src="/images/1.png" style="width:100%;" />
+먼저 [LittleSkin](https://littleskin.cn) 웹사이트를 엽니다
 <img src="/images/2.png" style="width:100%;" />
 <img src="/images/3.png" style="width:100%;" />
 <img src="/images/4.png" style="width:100%;" />

@@ -33,7 +33,7 @@ Premium Minecraft accounts can connect directly with no extra steps.
 Follow the steps in the images below:
 
 <div style="display:grid; grid-template-columns: 1fr; gap:16px; max-width:720px; margin:20px auto;">
-<img src="/images/1.png" style="width:100%;" />
+First open the [LittleSkin](https://littleskin.cn) website
 <img src="/images/2.png" style="width:100%;" />
 <img src="/images/3.png" style="width:100%;" />
 <img src="/images/4.png" style="width:100%;" />

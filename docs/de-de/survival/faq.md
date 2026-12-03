@@ -33,7 +33,7 @@ Premium-Minecraft-Accounts können sich direkt verbinden, ohne zusätzliche Schr
 Folge einfach den Schritten in den folgenden Bildern:
 
 <div style="display:grid; grid-template-columns: 1fr; gap:16px; max-width:720px; margin:20px auto;">
-<img src="/images/1.png" style="width:100%;" />
+Öffne zuerst die [LittleSkin](https://littleskin.cn)-Website
 <img src="/images/2.png" style="width:100%;" />
 <img src="/images/3.png" style="width:100%;" />
 <img src="/images/4.png" style="width:100%;" />

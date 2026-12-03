@@ -33,7 +33,7 @@ author: Chosen_1st , maomaozhanshi
 按照下面的圖片步驟操作即可：
 
 <div style="display:grid; grid-template-columns: 1fr; gap:16px; max-width:720px; margin:20px auto;">
-<img src="/images/1.png" style="width:100%;" />
+先開啟[LittleSkin](https://littleskin.cn)官網
 <img src="/images/2.png" style="width:100%;" />
 <img src="/images/3.png" style="width:100%;" />
 <img src="/images/4.png" style="width:100%;" />

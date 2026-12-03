@@ -79,8 +79,6 @@ Mit `/gmp market gui` öffnest du den globalen Markt und kannst dort mit anderen
 
 - Mit `/sell gui` öffnest du das Verkaufsmenü.
 - Lege die verkaufbaren Gegenstände in das Menü; nach dem Schließen des Menüs werden sie automatisch verkauft.
-- Für Reparaturen wird keine Gebühr erhoben.
-- Bei der Verschrottung von Maschinen wird ein Teil der Materialien zurückgegeben.
 
 **Vom System-Shop verkaufbare Gegenstände:**
 
