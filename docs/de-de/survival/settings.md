@@ -89,9 +89,9 @@ Mit `/gmp market gui` öffnest du den globalen Markt und kannst dort mit anderen
 | Rohgold        | 1,60  | Netheritbarren            | 90,00    |
 | Kohleerz       | 2,80  | Diamantblock              | 108,00   |
 | Rohkupferblock | 5,40  | Verzauberter Goldapfel    | 200,00   |
-| Roheisenblock  | 10,80 | Tiefenschieferkohleerz    | 250,00   |
-| Diamant        | 12,00 | Tiefenschiefer-Smaragderz | 680,00   |
-| Rohgoldblock   | 14,40 | Schwerer Kern             | 2.500,00 |
+| Roheisenblock  | 10,80 | Tiefenschieferkohleerz    | 200,00   |
+| Diamant        | 12,00 | Tiefenschiefer-Smaragderz | 560,00   |
+| Rohgoldblock   | 14,40 | Schwerer Kern             | 2.400,00 |
 
 ::: tip Achtung
 Die Verkaufspreise im System-Shop werden noch angepasst. Wenn du einen Preis für unangemessen hältst oder andere Vorschläge hast, melde dich gerne beim Management-Team.
