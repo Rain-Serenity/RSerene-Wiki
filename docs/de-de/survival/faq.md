@@ -16,7 +16,7 @@ Weitere Fragen sind jederzeit willkommen, melde sie uns gerne (≧∀≦)
 
 Die Serveradresse lautet: `Play.RSerene.com`
 
-Derzeit wird Minecraft Java Edition 26.3 unterstützt.
+Derzeit wird Minecraft Java Edition 26.4 unterstützt.
 
 ### F2: Warum kann sich mein Nicht-Premium-Account nicht mit dem Server verbinden?
 

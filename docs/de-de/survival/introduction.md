@@ -18,7 +18,7 @@ Registriere dich bitte zuerst bei <a href="https://littleskin.cn" target="_blank
 
 | Typ                       | Status                                                                        |
 |---------------------------|-------------------------------------------------------------------------------|
-| Unterstützte Version      | 26.3                                                                          |
+| Unterstützte Version      | 26.4                                                                          |
 | Geschäftsmodell           | Gemeinnütziger Server » Alles kostenlos + akzeptiert „bedingungslose“ Spenden |
 | Spielmodus                | Survival                                                                      |
 | Netzwerktyp               | Multi-Line                                                                    |
@@ -41,7 +41,7 @@ Registriere dich bitte zuerst bei <a href="https://littleskin.cn" target="_blank
 
 - **Reines Vanilla-Survival, ohne das Gameplay zu verändern**
 
-  Der Server nutzt die Vanilla-Mechaniken von Minecraft 26.3 und fügt keine Plugins oder Mods hinzu, die das Survival-Gleichgewicht beeinflussen. Vom Sammeln von Holz und Herstellen von Werkzeugen über den Bau von Häusern und Redstone-Vorrichtungen bis hin zu automatisierten Farmen – das Spiel funktioniert einfach so, wie es funktionieren sollte. Wir hoffen, dass du hier die vertraute Freude am ursprünglichen Survival erleben kannst.
+  Der Server nutzt die Vanilla-Mechaniken von Minecraft 26.4 und fügt keine Plugins oder Mods hinzu, die das Survival-Gleichgewicht beeinflussen. Vom Sammeln von Holz und Herstellen von Werkzeugen über den Bau von Häusern und Redstone-Vorrichtungen bis hin zu automatisierten Farmen – das Spiel funktioniert einfach so, wie es funktionieren sollte. Wir hoffen, dass du hier die vertraute Freude am ursprünglichen Survival erleben kannst.
 
 - **Gemeinnützig betrieben, Spielstand langfristig erhalten**
 

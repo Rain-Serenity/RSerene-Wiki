@@ -16,7 +16,7 @@ If you have any other questions, or find a problem not mentioned here, feel free
 
 Server address: `Play.RSerene.com`
 
-Minecraft Java Edition 26.3 is currently supported.
+Minecraft Java Edition 26.4 is currently supported.
 
 ### Q2: Why can't I connect with a non-premium account?
 

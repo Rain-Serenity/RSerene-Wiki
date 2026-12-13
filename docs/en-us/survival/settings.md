@@ -5,8 +5,8 @@
 
 - **Server address**: `Play.RSerene.com` (you can also type `/server Survival` on another RSerene server to join).
 - **Server core**: [Lophine](https://GitHub.com/LophineLabs/Lophine).
-- **Client compatibility**: clients from version 1.8 ~ 26.3 are supported.
-- **Recommended client version**: 26.3.
+- **Client compatibility**: clients from version 1.8 ~ 26.4 are supported.
+- **Recommended client version**: 26.4.
 - **Player count and difficulty**: up to 40 players online at the same time, with the difficulty set to Hard.
 - **View distance settings**: view distance 16, simulation distance 12.
 - **Sleep mechanic**: night time speeds up when 30% of online players are in bed. The server uses the original plugin [NoPhantomSleep](https://GitHub.com/Rain-Serenity/NoPhantomSleep); right-clicking a bed at night skips the whole night without spawning phantoms.

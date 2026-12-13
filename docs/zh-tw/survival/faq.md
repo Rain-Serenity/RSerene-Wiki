@@ -16,7 +16,7 @@ author: Chosen_1st , maomaozhanshi
 
 伺服器位址：`Play.RSerene.com`
 
-目前支援 Minecraft Java 版 26.3。
+目前支援 Minecraft Java 版 26.4。
 
 ### Q2：非正版帳號為什麼無法連線伺服器？
 
