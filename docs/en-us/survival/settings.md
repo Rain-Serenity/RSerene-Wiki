@@ -9,7 +9,7 @@
 - **Recommended client version**: 26.4.
 - **Player count and difficulty**: up to 40 players online at the same time, with the difficulty set to Hard.
 - **View distance settings**: view distance 16, simulation distance 12.
-- **Sleep mechanic**: night time speeds up when 30% of online players are in bed. The server uses the original plugin [NoPhantomSleep](https://GitHub.com/Rain-Serenity/NoPhantomSleep); right-clicking a bed at night skips the whole night without spawning phantoms.
+- **Sleep mechanic**: night time speeds up when 30% of online players are in bed, and the server uses the original plugin [NoPhantomSleep](https://GitHub.com/Rain-Serenity/NoPhantomSleep); right-clicking a bed at night counts as skipping the whole night, and no phantoms will spawn around you.
 - **Keep inventory on death**: enabled; you will not lose the items in your inventory when you die.
 
 ## World and Survival Systems

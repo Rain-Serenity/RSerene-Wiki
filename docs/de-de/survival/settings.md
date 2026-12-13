@@ -9,7 +9,7 @@
 - **Empfohlene Client-Version**: 26.4.
 - **Spielerzahl und Schwierigkeit**: Maximal 40 Spieler gleichzeitig, Schwierigkeitsgrad Schwer.
 - **Sichtweite**: Sichtweite 16, Simulationsdistanz 12.
-- **Schlafmechanik**: Wenn 30 % der online Spieler ins Bett gehen, beschleunigt die Nacht. Der Server verwendet das eigene Plugin [NoPhantomSleep](https://GitHub.com/Rain-Serenity/NoPhantomSleep). In der Nacht genügt ein Rechtsklick auf ein Bett, um die gesamte Nacht zu überspringen, ohne dass Phantoms spawnen.
+- **Schlafmechanik**: Wenn 30 % der online Spieler ins Bett gehen, beschleunigt die Nacht, und der Server verwendet das eigene Plugin [NoPhantomSleep](https://GitHub.com/Rain-Serenity/NoPhantomSleep). In der Nacht gilt ein Rechtsklick auf ein Bett als Überspringen der gesamten Nacht, und in deiner Umgebung spawnen keine Phantoms.
 - **Inventar beim Tod behalten**: Aktiviert; nach dem Tod verlierst du keine Gegenstände aus deinem Inventar.
 
 ## Welt- und Survival-Systeme
