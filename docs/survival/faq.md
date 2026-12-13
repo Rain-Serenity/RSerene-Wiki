@@ -16,7 +16,7 @@ author: Chosen_1st , maomaozhanshi
 
 服务器地址：`Play.RSerene.com`
 
-目前支持 Minecraft Java 版 26.3。
+目前支持 Minecraft Java 版 26.4。
 
 ### Q2：非正版账号为什么无法连接服务器？
 
