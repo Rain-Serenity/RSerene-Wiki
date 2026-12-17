@@ -107,7 +107,7 @@ This event combines ranking prizes, special awards, and participation rewards. A
 
 ### 🏆 Ranking Prizes
 
-- 🥇 **Champion**: Vanilla Survival balance 33,333 + Dragon Egg × 1 + Ice Crystal souvenir × 1 + title "Frostbound Creator"
+- 🥇 **Champion**: Vanilla Survival balance 33,333 + Dragon Egg × 1 + Ice Crystal souvenir × 1 + title "Frostbound Creator"+ special user group "Frostbound Companion" and matching permissions
     - **Item used**: Ice Crystal
     - **Custom name**: §bHeart of Everwinter
     - **Lore**:
@@ -117,7 +117,7 @@ This event combines ranking prizes, special awards, and participation rewards. A
       >
       > §8— RSerene · Frostbound Chapter Champion Commemoration
 
-- 🥈 **Runner-up**: Vanilla Survival balance 29,999 + chiseled packed ice souvenir × 1 + title "Ice Crystal Dreamweaver"
+- 🥈 **Runner-up**: Vanilla Survival balance 29,999 + chiseled packed ice souvenir × 1 + title "Ice Crystal Dreamweaver"+ special user group "Frostbound Companion" and matching permissions
     - **Item used**: Chiseled packed ice
     - **Custom name**: §bToken of Frostbloom
     - **Lore**:
@@ -127,7 +127,7 @@ This event combines ranking prizes, special awards, and participation rewards. A
       >
       > §8— RSerene · Frostbound Chapter Runner-up Commemoration
 
-- 🥉 **Third Place**: Vanilla Survival balance 26,666 + packed ice brick souvenir × 1 + title "Winter Artisan"
+- 🥉 **Third Place**: Vanilla Survival balance 26,666 + packed ice brick souvenir × 1 + title "Winter Artisan"+ special user group "Frostbound Companion" and matching permissions
     - **Item used**: Packed ice brick
     - **Custom name**: §bFirst Snow Pledge
     - **Lore**:
@@ -139,9 +139,9 @@ This event combines ranking prizes, special awards, and participation rewards. A
 
 ### ✨ Special Awards
 
-One winner per award, nominated by the judges. Ranking prize winners may also receive a special award.
+One winner per award, nominated by the judges.
 
-- 💡 **Best Creative Award**: Vanilla Survival balance 19,999 + amethyst cluster souvenir × 1 + title "Whimsical Builder"
+- 💡 **Best Creative Award**: Vanilla Survival balance 19,999 + amethyst cluster souvenir × 1 + title "Whimsical Builder"+ special user group "Frostbound Companion" and matching permissions
     - **Item used**: Amethyst cluster
     - **Custom name**: §dCrystal of Inspiration
     - **Lore**:
@@ -149,7 +149,7 @@ One winner per award, nominated by the judges. Ranking prize winners may also re
       >
       > §8— Best Creative Award Commemoration
 
-- ❄️ **Best Element Use Award**: Vanilla Survival balance 19,999 + fragile ice souvenir × 1 + title "Frostbound Explorer"
+- ❄️ **Best Element Use Award**: Vanilla Survival balance 19,999 + fragile ice souvenir × 1 + title "Frostbound Explorer"+ special user group "Frostbound Companion" and matching permissions
     - **Item used**: Fragile ice
     - **Custom name**: §bFrostbound Resonance
     - **Lore**:
@@ -157,7 +157,7 @@ One winner per award, nominated by the judges. Ranking prize winners may also re
       >
       > §8— Best Element Use Award Commemoration
 
-- 🎮 **Best Gameplay Award**: Vanilla Survival balance 19,999 + snowball souvenir × 1 + title "Frostbound Designer"
+- 🎮 **Best Gameplay Award**: Vanilla Survival balance 19,999 + snowball souvenir × 1 + title "Frostbound Designer"+ special user group "Frostbound Companion" and matching permissions
     - **Item used**: Snowball
     - **Custom name**: §bWinter Wonderland
     - **Lore**:

@@ -107,7 +107,7 @@ Die Veranstaltung kombiniert Platzierungspreise, Sonderpreise und Teilnahmepreis
 
 ### 🏆 Platzierungspreise
 
-- 🥇 **Meister**: Survival-Guthaben 33.333 + Drachenei × 1 + Eiskristall-Erinnerungsstück × 1 + Titel „Schöpfer des Frostreichs"
+- 🥇 **Meister**: Survival-Guthaben 33.333 + Drachenei × 1 + Eiskristall-Erinnerungsstück × 1 + Titel „Schöpfer des Frostreichs"+ spezielle Benutzergruppe „Weggefährte des Frostreichs" mit den entsprechenden Berechtigungen
     - **Getragener Gegenstand**: Eiskristall
     - **Benutzerdefinierter Name**: §bHerz des ewigen Winters
     - **Lore**:
@@ -117,7 +117,7 @@ Die Veranstaltung kombiniert Platzierungspreise, Sonderpreise und Teilnahmepreis
       >
       > §8– Rain Serenity · Frostreich-Neues Kapitel, Erinnerung an den Meister
 
-- 🥈 **Zweiter Platz**: Survival-Guthaben 29.999 + Erinnerungsstück aus gemeißeltem Packeis × 1 + Titel „Eiskristall-Traumgestalter"
+- 🥈 **Zweiter Platz**: Survival-Guthaben 29.999 + Erinnerungsstück aus gemeißeltem Packeis × 1 + Titel „Eiskristall-Traumgestalter"+ spezielle Benutzergruppe „Weggefährte des Frostreichs" mit den entsprechenden Berechtigungen
     - **Getragener Gegenstand**: Gemeißeltes Packeis
     - **Benutzerdefinierter Name**: §bZeugnis der Frostpracht
     - **Lore**:
@@ -127,7 +127,7 @@ Die Veranstaltung kombiniert Platzierungspreise, Sonderpreise und Teilnahmepreis
       >
       > §8– Rain Serenity · Frostreich-Neues Kapitel, Erinnerung an den zweiten Platz
 
-- 🥉 **Dritter Platz**: Survival-Guthaben 26.666 + Erinnerungsstück aus Packeisziegeln × 1 + Titel „Winterhandwerker"
+- 🥉 **Dritter Platz**: Survival-Guthaben 26.666 + Erinnerungsstück aus Packeisziegeln × 1 + Titel „Winterhandwerker"+ spezielle Benutzergruppe „Weggefährte des Frostreichs" mit den entsprechenden Berechtigungen
     - **Getragener Gegenstand**: Packeisziegel
     - **Benutzerdefinierter Name**: §bVersprechen des ersten Schnees
     - **Lore**:
@@ -139,9 +139,9 @@ Die Veranstaltung kombiniert Platzierungspreise, Sonderpreise und Teilnahmepreis
 
 ### ✨ Sonderpreise
 
-Für jeden Preis nominiert die Jury eine Person; Gewinner eines Platzierungspreises können zusätzlich einen Sonderpreis erhalten.
+Für jeden Preis nominiert die Jury eine Person.
 
-- 💡 **Preis für die beste Kreativität**: Survival-Guthaben 19.999 + Amethystcluster-Erinnerungsstück × 1 + Titel „Ideenarchitekt"
+- 💡 **Preis für die beste Kreativität**: Survival-Guthaben 19.999 + Amethystcluster-Erinnerungsstück × 1 + Titel „Ideenarchitekt"+ spezielle Benutzergruppe „Weggefährte des Frostreichs" mit den entsprechenden Berechtigungen
     - **Getragener Gegenstand**: Amethystcluster
     - **Benutzerdefinierter Name**: §dKristall der Inspiration
     - **Lore**:
@@ -149,7 +149,7 @@ Für jeden Preis nominiert die Jury eine Person; Gewinner eines Platzierungsprei
       >
       > §8– Erinnerung an den Preis für die beste Kreativität
 
-- ❄️ **Preis für die beste Elementnutzung**: Survival-Guthaben 19.999 + Sprödeis-Erinnerungsstück × 1 + Titel „Forscher des Frostreichs"
+- ❄️ **Preis für die beste Elementnutzung**: Survival-Guthaben 19.999 + Sprödeis-Erinnerungsstück × 1 + Titel „Forscher des Frostreichs"+ spezielle Benutzergruppe „Weggefährte des Frostreichs" mit den entsprechenden Berechtigungen
     - **Getragener Gegenstand**: Sprödeis
     - **Benutzerdefinierter Name**: §bEcho des Frostreichs
     - **Lore**:
@@ -157,7 +157,7 @@ Für jeden Preis nominiert die Jury eine Person; Gewinner eines Platzierungsprei
       >
       > §8– Erinnerung an den Preis für die beste Elementnutzung
 
-- 🎮 **Preis für das beste Gameplay**: Survival-Guthaben 19.999 + Eisball-Erinnerungsstück × 1 + Titel „Designer des Frostreichs"
+- 🎮 **Preis für das beste Gameplay**: Survival-Guthaben 19.999 + Eisball-Erinnerungsstück × 1 + Titel „Designer des Frostreichs"+ spezielle Benutzergruppe „Weggefährte des Frostreichs" mit den entsprechenden Berechtigungen
     - **Getragener Gegenstand**: Eisball
     - **Benutzerdefinierter Name**: §bWinterwunderland
     - **Lore**:
