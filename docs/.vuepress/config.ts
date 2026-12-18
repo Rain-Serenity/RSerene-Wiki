@@ -103,7 +103,7 @@ export default defineUserConfig({
             {
               type: 'text',
               // 🎉🎉🎉
-              content: `<ul><li>服务器已经更新到26.4！</li></ul>`,
+              content: `<ul><li>服务器已经更新到26.4.1！</li></ul>`,
               style: 'font-size: 12px;'
             },
             {
