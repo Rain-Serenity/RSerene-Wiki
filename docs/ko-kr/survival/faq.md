@@ -16,7 +16,7 @@ author: Chosen_1st , maomaozhanshi
 
 서버 주소: `Play.RSerene.com`
 
-현재 Minecraft Java 버전 26.4을 지원합니다.
+현재 Minecraft Java 버전 26.4.1을 지원합니다.
 
 ### Q2：비정품 계정은 왜 서버에 연결할 수 없나요?
 

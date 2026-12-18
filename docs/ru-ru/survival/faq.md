@@ -16,7 +16,7 @@ author: Chosen_1st , maomaozhanshi
 
 Адрес сервера: `Play.RSerene.com`
 
-Сейчас поддерживается Minecraft Java Edition 26.4.
+Сейчас поддерживается Minecraft Java Edition 26.4.1.
 
 ### Q2: Почему я не могу подключиться с нелицензионным аккаунтом?
 

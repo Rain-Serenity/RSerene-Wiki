@@ -16,7 +16,7 @@ author: Chosen_1st , maomaozhanshi
 
 サーバーアドレス：`Play.RSerene.com`
 
-現在、Minecraft Java 版 26.4 に対応しています。
+現在、Minecraft Java 版 26.4.1 に対応しています。
 
 ### Q2：非正規アカウントがサーバーに接続できないのはなぜですか？
 

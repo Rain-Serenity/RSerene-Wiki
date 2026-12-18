@@ -18,7 +18,7 @@ Please register an account at <a href="https://littleskin.cn" target="_blank">Li
 
 | Type                   | Status                                                                 |
 |------------------------|------------------------------------------------------------------------|
-| Supported Version      | 26.4                                                                   |
+| Supported Version      | 26.4.1                                                                   |
 | Operating Model        | Public Service » Completely free + accepting "unconditional" donations |
 | Game Mode              | Survival                                                               |
 | Network Type           | Multi-line                                                             |

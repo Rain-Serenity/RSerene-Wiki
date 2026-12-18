@@ -18,7 +18,7 @@ Registriere dich bitte zuerst bei <a href="https://littleskin.cn" target="_blank
 
 | Typ                       | Status                                                                        |
 |---------------------------|-------------------------------------------------------------------------------|
-| Unterstützte Version      | 26.4                                                                          |
+| Unterstützte Version      | 26.4.1                                                                          |
 | Geschäftsmodell           | Gemeinnütziger Server » Alles kostenlos + akzeptiert „bedingungslose“ Spenden |
 | Spielmodus                | Survival                                                                      |
 | Netzwerktyp               | Multi-Line                                                                    |
