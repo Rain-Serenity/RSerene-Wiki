@@ -12,8 +12,8 @@ If you would also like to create a club of your own, read the [Club System](/en-
 
 ## Official Clubs
 
-::: warning No Official Clubs Yet
-There are no officially established clubs on Rain Serenity at the moment.
+::: tip Current Status
+There is currently one officially established club on Rain Serenity.
 
 We encourage all players to look for like-minded partners and apply to create a club of your own! We look forward to seeing more interesting groups join the Rain Serenity community.
 :::
@@ -41,6 +41,24 @@ We hope to create more outstanding builds through communication and collaboratio
 
 ---
 -->
+
+### Yuzu Club
+
+::: tip Building & Creation · Technical Redstone
+A player club focused on building and technical redstone. Members can work together on city construction, landscaping, machine design, and various building and redstone projects, share building experience, and create signature works for Rain Serenity.
+:::
+
+| Item               | Info                                    |
+|--------------------|-----------------------------------------|
+| Club Leader        | Tian_a233                               |
+| Club Members       | TJNSSXxy, HDD2603, NeNe_Ayachi, billyta |
+| Member Count       | 5 players                               |
+| Club Direction     | Building & Creation, Technical Redstone |
+| Recruitment Status | Recruiting                              |
+
+**Club Introduction**
+
+We hope to create more outstanding building and technical redstone works through communication and collaboration among members, and welcome any player interested in building or technical redstone to join.
 
 ## Create Your Own Club
 

@@ -12,8 +12,8 @@ Wenn du ebenfalls einen eigenen Club gründen möchtest, lies zuerst das [Club-S
 
 ## Offizielle Clubs
 
-::: warning Noch keine offiziellen Clubs
-Auf Rain Serenity gibt derzeit noch keine gegründeten offiziellen Clubs.
+::: tip Aktuelle Lage
+Auf Rain Serenity gibt derzeit einen offiziellen Club.
 
 Wir ermutigen alle Spieler, Gleichgesinnte zu finden und die Gründung eines eigenen Clubs zu beantragen! Wir freuen uns auf weitere interessante Gruppen in der Rain-Serenity-Community.
 :::
@@ -41,6 +41,24 @@ Wir möchten durch Austausch und Zusammenarbeit zwischen den Mitgliedern noch ge
 
 ---
 -->
+
+### Club „Yuzu“
+
+::: tip Bauen & Kreativität · Redstone-Technik
+Ein Spielerclub, der sich auf kreatives Bauen und Redstone-Technik konzentriert. Die Mitglieder können gemeinsam an Stadtbau, Landschaftsgestaltung, Maschinenbau und verschiedenen Bau- und Redstone-Projekten arbeiten, Erfahrungen austauschen und charakteristische Werke für Rain Serenity schaffen.
+:::
+
+| Punkt               | Information                             |
+|---------------------|-----------------------------------------|
+| Clubleiter          | Tian_a233                               |
+| Clubmitglieder      | TJNSSXxy, HDD2603, NeNe_Ayachi, billyta |
+| Mitgliederzahl      | 5 Personen                              |
+| Clubrichtung        | Bauen & Kreativität, Redstone-Technik   |
+| Rekrutierungsstatus | Rekrutierung offen                      |
+
+**Club-Vorstellung**
+
+Wir möchten durch Austausch und Zusammenarbeit zwischen den Mitgliedern noch gelungenere Bau- und Redstone-Werke schaffen und heißen alle Spieler willkommen, die sich für Bauen und Redstone-Technik interessieren.
 
 ## Erstelle deinen eigenen Club
 
