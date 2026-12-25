@@ -176,4 +176,4 @@ Hier sind die derzeitigen Verarbeitungsfrequenzen und Anzahlbeschränkungen für
 | Schneeball                  | 120                             | 480                             |
 | Feuerwerksrakete            | 60                              | 240                             |
 | Enderperle                  | 20                              | 80                              |
-| Fallender Block             | 60                              | 240                             |
+| Fallender Block             | 120                             | 360                             |

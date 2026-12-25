@@ -176,4 +176,4 @@ The following are the current processing frequencies and count limits set for di
 | Snowball         | 120                              | 480                              |
 | Firework Rocket  | 60                               | 240                              |
 | Ender Pearl      | 20                               | 80                               |
-| Falling Block    | 60                               | 240                              |
+| Falling Block    | 120                              | 360                              |
