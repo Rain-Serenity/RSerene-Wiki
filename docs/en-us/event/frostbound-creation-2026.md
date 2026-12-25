@@ -2,7 +2,7 @@
 
 > Supported Version: **Minecraft Java Edition 26.4 (Deep Freeze)**  
 > Server: **RSerene** ｜ IP: `Play.RSerene.com` ｜ Vanilla Survival or Skyblock  
-> Event Start: **December 20, 2026**  
+> Event Start: **January 1, 2027**  
 > Event Type: **26.4 Version-Themed Creative Event**  
 > This event is **not an official Minecraft event** and is not affiliated with Mojang / Microsoft.
 
@@ -34,8 +34,8 @@ All of the above can be used as design material; there is no requirement to use 
 
 | Phase     | Time                  | Description                          |
 |:---------|:----------------------|:------------------------------------|
-| **Event Start** | **December 20, 2026** | Announcement posted; registration opens |
-| Preparation | December 20, 2026 — TBA | Players choose locations, design, and build |
+| **Event Start** | **January 1, 2027**   | Announcement posted; registration opens |
+| Preparation | January 1, 2027 — TBA   | Players choose locations, design, and build |
 | Submission | TBA | Submit coordinates, description, and screenshots |
 | **Judging** | **TBA** | Judges review entries on-site and assign scores |
 | Results | TBA | Announced in QQ group (902620497) and on the official website RSerene.com |

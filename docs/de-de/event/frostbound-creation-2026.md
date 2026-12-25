@@ -2,7 +2,7 @@
 
 > Gültige Version: **Minecraft Java Edition 26.4 (Deep Freeze)**  
 > Austragender Server: **Rain Serenity** | IP: `Play.RSerene.com` | Survival oder Skyblock  
-> Veranstaltungsbeginn: **20. Dezember 2026**  
+> Veranstaltungsbeginn: **1. Januar 2027**  
 > Veranstaltungstyp: **Kreative Veranstaltung zum Thema Version 26.4**  
 > Diese Veranstaltung ist **keine offizielle Minecraft-Veranstaltung** und steht in keinem Zusammenhang mit Mojang / Microsoft.
 
@@ -34,8 +34,8 @@ Alle oben genannten Inhalte können als Gestaltungsmaterial für die Werke diene
 
 | Phase                      | Zeit                      | Beschreibung                                                             |
 |:---------|:----------------------|:------------------------------------|
-| **Veranstaltungsbeginn**   | **20. Dezember 2026**     | Bekanntmachung der Veranstaltung, Anmeldung geöffnet                     |
-| Vorbereitungsphase         | 20. Dezember 2026 — offen | Spieler wählen selbst Standort, Design und bauen                         |
+| **Veranstaltungsbeginn**   | **1. Januar 2027**        | Bekanntmachung der Veranstaltung, Anmeldung geöffnet                     |
+| Vorbereitungsphase         | 1. Januar 2027 — offen    | Spieler wählen selbst Standort, Design und bauen                         |
 | Werkeinreichung            | offen                     | Koordinaten, Beschreibung und relevante Screenshots einreichen           |
 | **Offizielle Bewertung**   | **offen**                 | Jury besichtigt die Werke vor Ort und vergibt Punkte                     |
 | Bekanntgabe der Ergebnisse | offen                     | Bekanntgabe in der QQ-Gruppe (902620497) und auf der Website RSerene.com |
