@@ -76,6 +76,10 @@ export default defineUserConfig({
             text: '最新活动',
             children: ['/event/frostbound-creation-2026.md', '/event/golden-autumn-bedwars-2026.md', '/event/concerto-of-blocks-2026.md'],
           }],
+          '/clubs/': [{
+            text: '社团',
+            children: ['/clubs/club-guide.md', '/clubs/club-list.md'],
+          }],
           '/survival/': [{
             text: '纯净生存',
             children: ['/survival/introduction.md', '/survival/settings.md', '/survival/command.md', '/survival/faq.md'],
@@ -92,6 +96,7 @@ export default defineUserConfig({
         navbar: [
           { text: "主页", link: "/" },
           { text: "最新活动", children: [ {text: '雨润·霜境新章', link: '/event/frostbound-creation-2026.html'}, {text: '雨润九州·金秋床战(已结束)', link: '/event/golden-autumn-bedwars-2026.html'}, {text: '方块协奏曲(已结束)', link: '/event/concerto-of-blocks-2026.html'}]},
+          { text: "社团", children: [ {text: '社团机制', link: '/clubs/club-guide.html'}, {text: '社团列表', link: '/clubs/club-list.html'}]},
           { text: '纯净生存', children: [ {text: '简单介绍', link: '/survival/introduction.html'}, {text: '基本设定', link: '/survival/settings.html'}, {text: '指令列表', link: '/survival/command.html'}, {text: '常见问题', link: '/survival/faq.html'} ] },
           { text: '空岛生存', children: [ {text: '简单介绍', link: '/island/introduction.html'}, {text: '基本设定', link: '/island/settings.html'}, {text: '指令列表', link: '/island/command.html'}, {text: '常见问题', link: '/island/faq.html'} ] },
           { text: '关于我们', children: [ {text: '服务器历史', link: '/about/history.html'}, {text: '服务器贡献者', link: '/about/contributions.html'}, {text: '服务器管理条例', link: '/about/rules.html'}, {text: '赞助服务器', link: '/about/sponsor.html'} ] },
