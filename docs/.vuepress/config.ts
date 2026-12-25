@@ -76,10 +76,6 @@ export default defineUserConfig({
             text: '最新活动',
             children: ['/event/frostbound-creation-2026.md', '/event/golden-autumn-bedwars-2026.md', '/event/concerto-of-blocks-2026.md'],
           }],
-          '/clubs/': [{
-            text: '社团',
-            children: ['/clubs/club-guide.md', '/clubs/club-list.md'],
-          }],
           '/survival/': [{
             text: '纯净生存',
             children: ['/survival/introduction.md', '/survival/settings.md', '/survival/command.md', '/survival/faq.md'],
@@ -87,6 +83,10 @@ export default defineUserConfig({
           '/island/': [{
             text: '空岛生存',
             children: ['/island/introduction.md', '/island/settings.md', '/island/command.md', '/island/faq.md'],
+          }],
+          '/clubs/': [{
+            text: '社团',
+            children: ['/clubs/club-guide.md', '/clubs/club-list.md'],
           }],
           '/about/': [{
             text: '关于我们',
@@ -96,9 +96,9 @@ export default defineUserConfig({
         navbar: [
           { text: "主页", link: "/" },
           { text: "最新活动", children: [ {text: '雨润·霜境新章', link: '/event/frostbound-creation-2026.html'}, {text: '雨润九州·金秋床战(已结束)', link: '/event/golden-autumn-bedwars-2026.html'}, {text: '方块协奏曲(已结束)', link: '/event/concerto-of-blocks-2026.html'}]},
-          { text: "社团", children: [ {text: '社团机制', link: '/clubs/club-guide.html'}, {text: '社团列表', link: '/clubs/club-list.html'}]},
           { text: '纯净生存', children: [ {text: '简单介绍', link: '/survival/introduction.html'}, {text: '基本设定', link: '/survival/settings.html'}, {text: '指令列表', link: '/survival/command.html'}, {text: '常见问题', link: '/survival/faq.html'} ] },
           { text: '空岛生存', children: [ {text: '简单介绍', link: '/island/introduction.html'}, {text: '基本设定', link: '/island/settings.html'}, {text: '指令列表', link: '/island/command.html'}, {text: '常见问题', link: '/island/faq.html'} ] },
+          { text: "社团", children: [ {text: '社团机制', link: '/clubs/club-guide.html'}, {text: '社团列表', link: '/clubs/club-list.html'}]},
           { text: '关于我们', children: [ {text: '服务器历史', link: '/about/history.html'}, {text: '服务器贡献者', link: '/about/contributions.html'}, {text: '服务器管理条例', link: '/about/rules.html'}, {text: '赞助服务器', link: '/about/sponsor.html'} ] },
           { text: '相关链接', children: [ {text: 'GitHub', link: 'https://GitHub.com/Rain-Serenity/'}, {text: 'MCBBS纪念版', link: 'https://www.MCBBS.co/thread-5031-1-1.html'}, {text: 'MineBBS', link: 'https://www.MineBBS.com/threads/1-21-1.28390/'}, {text: 'Minecraft Wiki', link: 'https://Minecraft.Wiki/'}, {text: 'NameMC', link: 'https://NameMC.com/server/play.rserene.com'}, {text: '服务器封禁列表', link: 'https://Bans.RSerene.com/'}, {text: '苦力怕论坛', link: 'https://KLPBBS.com/thread-171662-1-1.html'} ]}
         ],
