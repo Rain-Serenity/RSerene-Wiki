@@ -41,7 +41,7 @@ Please register an account at <a href="https://littleskin.cn" target="_blank">Li
 
 - **Vanilla survival with no extra gameplay changes**
 
-  The server uses vanilla Minecraft 26.4 mechanics, with no plugins or mods that affect survival balance. From gathering wood and crafting tools to building houses, redstone contraptions, and automated farms, you play the game the way it is meant to be played. We hope you can enjoy the familiar fun of vanilla survival here.
+  The server uses vanilla Minecraft 26.4.1 mechanics, with no plugins or mods that affect survival balance. From gathering wood and crafting tools to building houses, redstone contraptions, and automated farms, you play the game the way it is meant to be played. We hope you can enjoy the familiar fun of vanilla survival here.
 
 - **Non-profit operation with long-term world retention**
 
