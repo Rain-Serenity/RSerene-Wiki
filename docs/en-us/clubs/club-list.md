@@ -58,7 +58,7 @@ A player club focused on building and technical redstone. Members can work toget
 
 **Club Introduction**
 
-We hope to create more outstanding building and technical redstone works through communication and collaboration among members, and welcome any player interested in building or technical redstone to join.
+- We hope to create more outstanding building and technical redstone works through communication and collaboration among members, and welcome any player interested in building or technical redstone to join.
 
 ### Greenland
 
@@ -72,11 +72,11 @@ We hope to create more outstanding building and technical redstone works through
 
 **Club Introduction**  
 
-Our members are jacks of all trades, working on technical redstone and building. We were also the October BedWars champions. The club has already established a basic technical redstone system, so we can produce the vast majority of our own resources. We are also continuously expanding our building complex, with more than 10 structures of various sizes and nearly 20 medium- and large-scale redstone contraptions completed.  
+- Our members are jacks of all trades, working on technical redstone and building. We were also the October BedWars champions. The club has already established a basic technical redstone system, so we can produce the vast majority of our own resources. We are also continuously expanding our building complex, with more than 10 structures of various sizes and nearly 20 medium- and large-scale redstone contraptions completed.  
 
 **Club Direction**  
 
-Members can independently create their own builds, redstone machines, and more; we also collaborate among ourselves under coordinated planning to create larger buildings and building complexes. We welcome other clubs to work with us and will actively take part in the server's events. Together, let's help build a great Rain Serenity server.
+- Members can independently create their own builds, redstone machines, and more; we also collaborate among ourselves under coordinated planning to create larger buildings and building complexes. We welcome other clubs to work with us and will actively take part in the server's events. Together, let's help build a great Rain Serenity server.
 
 ## Create Your Own Club
 
