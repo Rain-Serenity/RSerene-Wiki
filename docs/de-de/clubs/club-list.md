@@ -13,7 +13,7 @@ Wenn du ebenfalls einen eigenen Club gründen möchtest, lies zuerst das [Club-S
 ## Offizielle Clubs
 
 ::: tip Aktuelle Lage
-Auf Rain Serenity gibt derzeit einen offiziellen Club.
+Auf Rain Serenity gibt derzeit zwei offizielle Clubs.
 
 Wir ermutigen alle Spieler, Gleichgesinnte zu finden und die Gründung eines eigenen Clubs zu beantragen! Wir freuen uns auf weitere interessante Gruppen in der Rain-Serenity-Community.
 :::
@@ -59,6 +59,24 @@ Ein Spielerclub, der sich auf kreatives Bauen und Redstone-Technik konzentriert.
 **Club-Vorstellung**
 
 Wir möchten durch Austausch und Zusammenarbeit zwischen den Mitgliedern noch gelungenere Bau- und Redstone-Werke schaffen und heißen alle Spieler willkommen, die sich für Bauen und Redstone-Technik interessieren.
+
+### Grönland
+
+| Punkt               | Information                                                                      |
+|---------------------|----------------------------------------------------------------------------------|
+| Clubleiter          | Ellian__116                                                                      |
+| Clubmitglieder      | CH3Cl_, HeTun233, shiliuxio_6, YUZHONGTIANHUA, Huanmingyu469, Vertin1, XiaoYeeaa |
+| Mitgliederzahl      | 8 Personen                                                                       |
+| Clubrichtung        | Bauen, praktische Redstone-Technik                                               |
+| Rekrutierungsstatus | Rekrutierung pausiert                                                            |
+
+**Club-Vorstellung**  
+
+Unsere Mitglieder können ein bisschen von allem, vor allem Redstone-Technik und Bauen. Wir waren außerdem die BedWars-Champions im Oktober. Der Club hat bereits ein grundlegendes Redstone-System aufgebaut, mit dem wir den Großteil unserer Ressourcen selbst herstellen können. Gleichzeitig bauen wir unser Gebäudeensemble weiter aus: Mehr als 10 Bauwerke unterschiedlicher Größe und fast 20 mittelgroße sowie große Redstone-Anlagen sind bereits fertiggestellt.  
+
+**Clubrichtung**  
+
+Mitglieder können eigenständig eigene Bauwerke, Redstone-Maschinen und mehr erschaffen; außerdem arbeiten wir unter gemeinsamer Planung zusammen, um größere Gebäude und ganze Gebäudeensembles zu errichten. Wir begrüßen die Zusammenarbeit mit anderen Clubs und nehmen aktiv an den Veranstaltungen des Servers teil. Gemeinsam mit allen bauen wir einen großartigen Rain-Serenity-Server auf.
 
 ## Erstelle deinen eigenen Club
 

@@ -13,7 +13,7 @@ If you would also like to create a club of your own, read the [Club System](/en-
 ## Official Clubs
 
 ::: tip Current Status
-There is currently one officially established club on Rain Serenity.
+There are currently two officially established clubs on Rain Serenity.
 
 We encourage all players to look for like-minded partners and apply to create a club of your own! We look forward to seeing more interesting groups join the Rain Serenity community.
 :::
@@ -59,6 +59,24 @@ A player club focused on building and technical redstone. Members can work toget
 **Club Introduction**
 
 We hope to create more outstanding building and technical redstone works through communication and collaboration among members, and welcome any player interested in building or technical redstone to join.
+
+### Greenland
+
+| Item               | Info                                                                             |
+|--------------------|----------------------------------------------------------------------------------|
+| Club Leader        | Ellian__116                                                                      |
+| Club Members       | CH3Cl_, HeTun233, shiliuxio_6, YUZHONGTIANHUA, Huanmingyu469, Vertin1, XiaoYeeaa |
+| Member Count       | 8 players                                                                        |
+| Club Direction     | Building, Practical Redstone                                                     |
+| Recruitment Status | Recruiting Paused                                                                |
+
+**Club Introduction**  
+
+Our members are jacks of all trades, working on technical redstone and building. We were also the October BedWars champions. The club has already established a basic technical redstone system, so we can produce the vast majority of our own resources. We are also continuously expanding our building complex, with more than 10 structures of various sizes and nearly 20 medium- and large-scale redstone contraptions completed.  
+
+**Club Direction**  
+
+Members can independently create their own builds, redstone machines, and more; we also collaborate among ourselves under coordinated planning to create larger buildings and building complexes. We welcome other clubs to work with us and will actively take part in the server's events. Together, let's help build a great Rain Serenity server.
 
 ## Create Your Own Club
 
