@@ -12,71 +12,85 @@ If you would also like to create a club of your own, read the [Club System](/en-
 
 ## Official Clubs
 
-::: tip Current Status
-There are currently two officially established clubs on Rain Serenity.
+Rain Serenity currently has **3 official clubs**, each with its own direction and activities.
 
-We encourage all players to look for like-minded partners and apply to create a club of your own! We look forward to seeing more interesting groups join the Rain Serenity community.
-:::
-
-<!--
-## Example Club
-
-### Rain Serenity Builders Association
-
-::: tip Building & Creation · City Construction
-A player club focused on building and server construction. Members can take part in city projects, landscaping, and various building works together, share building experience, and create signature works for Rain Serenity.
-:::
-
-| Item | Info |
-| --- | --- |
-| Club Leader | Example Player |
-| Club Members | Example Player, Player A, Player B, Player C |
-| Member Count | 4 players |
-| Club Direction | Building & Creation, City Construction |
-| Recruitment Status | Recruiting |
-
-**Club Introduction**
-
-We hope to create more outstanding builds through communication and collaboration among members, and we welcome any player interested in building to join us.
-
----
--->
+You can find a club that matches your interests, or team up with other players to create a new one.
 
 ### Yuzu Club
 
 ::: tip Building & Creation · Technical Redstone
-A player club focused on building and technical redstone. Members can work together on city construction, landscaping, machine design, and various building and redstone projects, share building experience, and create signature works for Rain Serenity.
+A player club focused on building and technical redstone, dedicated to creating signature works for Rain Serenity through collaboration and exchange among its members.
 :::
 
 | Item               | Info                                    |
 |--------------------|-----------------------------------------|
 | Club Leader        | Tian_a233                               |
-| Club Members       | TJNSSXxy, HDD2603, NeNe_Ayachi, billyta |
+| Club Members       | billyta, HDD2603, NeNe_Ayachi, TJNSSXxy |
 | Member Count       | 5 players                               |
 | Club Direction     | Building & Creation, Technical Redstone |
 | Recruitment Status | Recruiting                              |
 
 **Club Introduction**
 
-- We hope to create more outstanding building and technical redstone works through communication and collaboration among members, and welcome any player interested in building or technical redstone to join.
+- We hope to create more outstanding building and technical redstone works through communication and collaboration among members.
+
+- Members can take part in city construction, landscaping, machine design, and various building and redstone projects, sharing experience and learning from one another.
+
+- We also welcome players interested in building and technical redstone to join us and create more fun works together.
 
 ### Greenland
+
+::: tip Building · Practical Redstone
+A comprehensive club combining creative building with practical technical redstone. It has a sizeable building complex and automated facilities, and takes an active part in server events.
+:::
 
 | Item               | Info                                                                             |
 |--------------------|----------------------------------------------------------------------------------|
 | Club Leader        | Ellian__116                                                                      |
-| Club Members       | CH3Cl_, HeTun233, shiliuxio_6, YUZHONGTIANHUA, Huanmingyu469, Vertin1, XiaoYeeaa |
+| Club Members       | CH3Cl_, HeTun233, Huanmingyu469, shiliuxio_6, Vertin1, XiaoYeeaa, YUZHONGTIANHUA |
 | Member Count       | 8 players                                                                        |
 | Club Direction     | Building, Practical Redstone                                                     |
 | Recruitment Status | Recruiting Paused                                                                |
 
-**Club Introduction**  
+**Club Introduction**
 
-- Our members are jacks of all trades, working on technical redstone and building. We were also the October BedWars champions. The club has already established a basic technical redstone system, so we can produce the vast majority of our own resources. We are also continuously expanding our building complex, with more than 10 structures of various sizes and nearly 20 medium- and large-scale redstone contraptions completed.  
+- Members all have some experience in building and technical redstone.
 
-**Club Direction**  
+- The club has already established a basic technical redstone system, so the vast majority of resources can be produced in-house.
 
-- Members can independently create their own builds, redstone machines, and more; we also collaborate among ourselves under coordinated planning to create larger buildings and building complexes. We welcome other clubs to work with us and will actively take part in the server's events. Together, let's help build a great Rain Serenity server.
+- At the same time, we keep expanding our building complex, with more than ten structures of various sizes and nearly twenty medium- and large-scale redstone contraptions completed.
+
+**Club Development Direction**
+
+- Members can independently create their own builds and redstone machines, or collaborate under coordinated planning to construct larger buildings and building complexes.
+
+- We welcome cooperation with other clubs and actively take part in all kinds of server events, helping build a great Rain Serenity server together with everyone.
+
+### PIXEL BLOCKS CLUB
+
+::: tip Building · Technical Redstone · Minigames
+A comprehensive Minecraft club centered on creativity, exploration, and entertainment, bringing together building, automation, and gaming in one place.
+:::
+
+| Item               | Info                                    |
+|--------------------|-----------------------------------------|
+| Club Leader        | EarliestWater                           |
+| Club Members       | pingguoqqq, xuanshaofuzhu, Z_P_F        |
+| Member Count       | 4 players                               |
+| Club Direction     | Building, Technical Redstone, Minigames |
+| Recruitment Status | Recruiting                              |
+
+**Club Introduction**
+
+- The club focuses on three main directions: creative building, survival automation, and minigame design.
+
+- Whether you enjoy crafting distinctive builds, researching efficient survival automation, or designing fun minigames and organizing group activities, we want every member to find their own fun here.
+
+- We respect different playstyles and encourage open exchange, technical sharing, and teamwork.
+
+- Whether you are a builder, a technical redstone enthusiast, or a casual player who likes exploring different ways to play, you are welcome to join us and find like-minded partners.
+
+- Let's unleash our creativity, share the fun, and help maintain and build a great Rain Serenity server together!
 
 ## Create Your Own Club
 
@@ -84,12 +98,22 @@ If you already have a solid club idea and have found like-minded partners, consi
 
 ::: tip Application Requirements
 - **Member Count:** 4–8 long-term active players
+
 - **How to Apply:** Contact @Chosen_1st to submit your application
+
 - **Requirements:** A clear club direction and compliance with the relevant server rules
-:::
+  :::
 
 ## Server Support for Clubs
 
-The server management team will provide necessary assistance and support to eligible clubs, including event promotion, technical assistance, venue arrangement, and other reasonable support.
+The server management team will provide necessary assistance and support to eligible clubs, including:
+
+- **Event Promotion:** Help promote club events and related works.
+
+- **Technical Assistance:** Provide necessary technical support for club construction and projects.
+
+- **Venue Arrangement:** Coordinate venues for club events and building activities based on actual conditions.
+
+- **Other Support:** Offer reasonable assistance for the club's healthy development.
 
 We look forward to more interesting clubs being established on Rain Serenity!
