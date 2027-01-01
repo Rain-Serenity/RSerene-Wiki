@@ -46,3 +46,4 @@ All donations go toward covering the server's daily operating and maintenance co
 | CH3Cl_          | ￥11.45      | 2026.12.05     | 这个月的朋友费                      |
 | Zjmmm           | ￥20.00      | 2026.12.10     | zjmmm                        |
 | TJNssXxy        | ￥50.00      | 2026.12.18     | 😡💰😡💰😡💰😡                      |
+| 3_5289          | ￥30.00      | 2027.01.01     | 无                            |

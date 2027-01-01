@@ -46,3 +46,4 @@ Alle Spenden decken die täglichen Betriebs- und Wartungskosten des Servers. Wir
 | CH3Cl_          | ￥11,45      | 05.12.2026     | 这个月的朋友费                      |
 | Zjmmm           | ￥20,00      | 10.12.2026     | zjmmm                        |
 | TJNssXxy        | ￥50,00      | 18.12.2026     | 😡💰😡💰😡💰😡                      |
+| 3_5289          | ￥30,00      | 01.01.2027     | 无                            |
