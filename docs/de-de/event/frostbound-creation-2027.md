@@ -32,16 +32,14 @@ Alle oben genannten Inhalte können als Gestaltungsmaterial für die Werke diene
 
 ## 📅 Zeitplan
 
-| Phase                      | Zeit                      | Beschreibung                                                             |
-|:---------|:----------------------|:------------------------------------|
-| **Veranstaltungsbeginn**   | **1. Januar 2027**        | Bekanntmachung der Veranstaltung, Anmeldung geöffnet                     |
-| Vorbereitungsphase         | 1. Januar 2027 — offen    | Spieler wählen selbst Standort, Design und bauen                         |
-| Werkeinreichung            | offen                     | Koordinaten, Beschreibung und relevante Screenshots einreichen           |
-| **Offizielle Bewertung**   | **offen**                 | Jury besichtigt die Werke vor Ort und vergibt Punkte                     |
-| Bekanntgabe der Ergebnisse | offen                     | Bekanntgabe in der QQ-Gruppe (902620497) und auf der Website RSerene.com |
-| Preisvergabe               | offen                     | Vergabe durch das Server-Verwaltungsteam                                 |
-
-Die genauen Fristen und Bewertungstermine werden je nach tatsächlicher Teilnehmerzahl gesondert bekannt gegeben.
+| Phase                       | Zeit                              | Beschreibung                                                             |
+|:---------------------------|:---------------------------------|:-------------------------------------------------------------------------|
+| **Veranstaltungsbeginn**    | **1. Januar 2027**                | Bekanntmachung der Veranstaltung, Anmeldung geöffnet                     |
+| Vorbereitungsphase          | 1. Januar 2027 — 9. Februar 2027  | Spieler wählen selbst Standort, Design und bauen                         |
+| Werkeinreichung             | 10. Februar 2027                  | Koordinaten, Beschreibung und relevante Screenshots einreichen           |
+| **Offizielle Bewertung**    | **11. Februar 2027**              | Jury besichtigt die Werke vor Ort und vergibt Punkte                     |
+| Bekanntgabe der Ergebnisse  | 12. Februar 2027                  | Bekanntgabe in der QQ-Gruppe (902620497) und auf der Website RSerene.com |
+| Preisvergabe                | 13. Februar 2027                  | Vergabe durch das Server-Verwaltungsteam                                 |
 
 ## 📋 Teilnahmeregeln
 

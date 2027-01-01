@@ -32,16 +32,14 @@ All of the above can be used as design material; there is no requirement to use 
 
 ## 📅 Timeline
 
-| Phase     | Time                  | Description                          |
-|:---------|:----------------------|:------------------------------------|
-| **Event Start** | **January 1, 2027**   | Announcement posted; registration opens |
-| Preparation | January 1, 2027 — TBA   | Players choose locations, design, and build |
-| Submission | TBA | Submit coordinates, description, and screenshots |
-| **Judging** | **TBA** | Judges review entries on-site and assign scores |
-| Results | TBA | Announced in QQ group (902620497) and on the official website RSerene.com |
-| Prizes | TBA | Distributed by the server management team |
-
-Exact deadlines and judging arrangements will be announced separately based on the number of participants.
+| Phase            | Time                                | Description                                                               |
+|:----------------|:-----------------------------------|:--------------------------------------------------------------------------|
+| **Event Start**  | **January 1, 2027**                 | Announcement posted; registration opens                                   |
+| Preparation      | January 1, 2027 — February 9, 2027  | Players choose locations, design, and build                               |
+| Submission       | February 10, 2027                   | Submit coordinates, description, and screenshots                          |
+| **Judging**      | **February 11, 2027**               | Judges review entries on-site and assign scores                           |
+| Results          | February 12, 2027                   | Announced in QQ group (902620497) and on the official website RSerene.com |
+| Prizes           | February 13, 2027                   | Distributed by the server management team                                 |
 
 ## 📋 Entry Rules
 
